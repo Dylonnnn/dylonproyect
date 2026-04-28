@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "WeatherApp",
+    "slug": "weather-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#4A90E2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.weatherapp.dev",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Esta app necesita tu ubicación para mostrarte el clima de tu zona."
+      }
+    },
+    "android": {
+      "package": "com.weatherapp.dev",
+      "adaptiveIcon": {
+        "backgroundColor": "#4A90E2"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permite a $(PRODUCT_NAME) acceder a tu ubicación."
+        }
+      ]
+    ]
+  }
+}

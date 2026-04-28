@@ -1,0 +1,1 @@
+es una app del  clima con persistencia de datos en tu cuenta (no es tan especifica al ser una api de estados unidos y gratis)pero buscando por provincia es posible que sea mas exacta
